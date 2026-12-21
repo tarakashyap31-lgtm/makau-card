@@ -1,0 +1,3 @@
+# Real files (/.well-known/assetlinks.json, /icons/*, /sw.js, /manifest.webmanifest) pehle serve hote hain;
+# baaki sab SPA ke liye index.html (200 rewrite).
+/*    /index.html    200

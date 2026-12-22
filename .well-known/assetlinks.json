@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "app.netlify.makaucard.twa",
-        "sha256_cert_fingerprints": ["D0:E2:59:14:85:37:90:3A:31:39:B6:C1:3D:70:91:29:22:DF:45:68:90:50:C2:55:B5:2A:39:66:0C:B7:30:CE"]
+        "package_name": "app.netlify.makau_card_ot7u.twa",
+        "sha256_cert_fingerprints": ["E4:AF:01:6F:DD:65:1A:36:16:CD:47:36:7C:91:69:9B:E3:C1:3B:F8:92:EA:62:04:99:40:10:8A:6A:42:1E:42"]
       }
     }]

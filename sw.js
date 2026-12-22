@@ -1,7 +1,7 @@
 /* Makau Card service worker: sirf app shell + static icons cache hote hain.
    Supabase (auth/API/storage/functions), Razorpay, Google Translate aur har non-GET request
    ko ye kabhi nahi chhuta - sab seedha network se jata hai. */
-const VER = "mc-v1";
+const VER = "mc-v2";
 const SHELL = ["/", "/index.html", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/maskable-512.png"];
 
 self.addEventListener("install", e => {
